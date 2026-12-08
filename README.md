@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Aditi Prajapati 👋
 
-<!--
-**aditi-prajapati-tech/aditi-prajapati-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student  
+💻 Interested in Technology and Software Development
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Learning and improving my technical skills.
+- 🔭 Have completed one Python project.
+- 💡 Interested in exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills & Technologies
+- Python
+- C
+- SQL
+- Flutter
+
+## Tools
+- Visual Studio Code
+- GitHub
+- GitHub Desktop
+
+## My Project
+- Smart File Organizer – Python Desktop Application
+
+## Connect With Me
+- GitHub: aditi-prajapati-tech
